@@ -1,0 +1,127 @@
+:root {
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey: hsl(0, 0%, 20%);
+    --dark-grey: hsl(0, 0%, 12%);
+    --black: hsl(0, 0%, 8%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--black);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card container */
+.card {
+    background-color: var(--dark-grey);
+    text-align: center;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 350px;
+    width: 90%;
+}
+
+/* Profile Image */
+.img-profile {
+    width: 80px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+/* Text */
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.location {
+    color: var(--green);
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.quote {
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    color: hsl(0, 0%, 80%);
+}
+
+/* Links */
+
+.links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.links a {
+    display: block;
+    padding: 0.75rem;
+    background-color: var(--grey);
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.links a:hover {
+    background-color: var(--green);
+    color: black;
+}
+
+
+.attribution {
+    font-size: 0.7rem;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+/* Responsive media query */
+
+@media (max-width:500px) {
+    .img-profile {
+        display: none;
+    }
+
+    .card {
+        padding: 1.5rem;
+    }
+
+    h1 {
+        font-size: 1.2rem;
+    }
+
+    .quote {
+        font-size: 0.85rem;
+    }
+
+    .links a {
+        padding: 0.65rem;
+        font-size: 0.9rem;
+    }
+
+    .attribution {
+        font-size: 0.5rem;
+    }
+}
+
